@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: AOC_SniperEnemy
+  m_Controller: {fileID: 9100000, guid: 6d275cf4569624dd0a8d489a8c24e1f6, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: c0085c3ead5dc80449280b71c7516703, type: 3}
+    m_OverrideClip: {fileID: -2603478504544128241, guid: 63c51f6bdc35a274d914bfebe85940aa, type: 3}
+  - m_OriginalClip: {fileID: -6007757449962860241, guid: 97fc1a60d662d9644a1766ed1a4aa29d, type: 3}
+    m_OverrideClip: {fileID: -4579541417933013020, guid: 63c51f6bdc35a274d914bfebe85940aa, type: 3}
+  - m_OriginalClip: {fileID: -4296388835773096099, guid: 97fc1a60d662d9644a1766ed1a4aa29d, type: 3}
+    m_OverrideClip: {fileID: -5590276690320185796, guid: 63c51f6bdc35a274d914bfebe85940aa, type: 3}
